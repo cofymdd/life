@@ -1,0 +1,10 @@
+This is a simple Game of Life simulation.
+
+Press any key to advance the simulation by one generation.
+The game runs in a grid, and each cell lives or dies based on its neighbors.
+
+Rules:
+- A live cell survives only if it has 2 or 3 live neighbors.
+- A dead cell becomes alive only if it has exactly 3 live neighbors.
+- In all other cases, the cell dies or stays dead.
+- Neighbor count includes the eight surrounding cells.

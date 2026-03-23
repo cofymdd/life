@@ -1,0 +1,39 @@
+{
+   "file_scan_exclusions": [
+      "**/.DS_Store",
+      "**/.git",
+      "**/.github",
+      "**/.gitignore",
+      "**/.direnv",
+      "**/.envrc",
+      "**/.venv",
+      "**/.style.yapf",
+      "**/alejandra.toml",
+      "**/.python-version",
+      "**/pyproject.toml",
+      "**/flake.lock",
+      "**/uv.lock",
+      "**/LICENSE",
+      "**/README",
+   ],
+   "languages": {
+      "Nix": {
+         "language_servers": ["nixd", "wakatime", "!nil"],
+         "formatter": {
+            "external": {
+               "command": "alejandra",
+               "arguments": ["--quiet", "--"],
+            },
+         },
+      },
+      "Python": {
+         "language_servers": ["pyright", "wakatime", "!pylsp"],
+         "formatter": {
+            "external": {
+               "command": "yapf",
+               "arguments": null,
+            },
+         },
+      },
+   },
+}
